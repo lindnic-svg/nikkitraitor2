@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; text-align: center; margin: 0; padding: 0; }
+#app { padding: 20px; }
+input { padding: 10px; margin: 10px; }
+button { padding: 10px 20px; margin: 10px; }
+#scoreboard { margin-top: 20px; }
+.player { padding: 5px; border-bottom: 1px solid #ccc; }
+.immunity { color: green; font-weight: bold; }
+.eliminated { color: red; text-decoration: line-through; }

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Traitors Game</title>
+    <link rel='stylesheet' href='style.css'>
+</head>
+<body>
+    <div id='app'>
+        <h1>Traitors Game</h1>
+        <div id='lobby'>
+            <input type='text' id='playerName' placeholder='Enter your name'>
+            <button onclick='joinGame()'>Join Game</button>
+            <div id='playersList'></div>
+            <button id='startGameBtn' onclick='startGame()' style='display:none;'>Start Game</button>
+        </div>
+        <div id='gameArea' style='display:none;'>
+            <h2 id='phaseTitle'></h2>
+            <div id='scoreboard'></div>
+            <div id='miniGame'></div>
+            <div id='votingArea'></div>
+            <button id='playAgainBtn' onclick='resetGame()' style='display:none;'>Play Again</button>
+        </div>
+    </div>
+    <script src='script.js'></script>
+</body>
+</html>
